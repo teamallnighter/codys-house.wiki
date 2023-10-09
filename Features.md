@@ -1,5 +1,9 @@
 # Tabbed Feature
 
+[Tabbed Feature Info Page](https://codyhouse.co/ds/components/info/tabbed-features-v2)
+
+[Tabbed Feature Demo](https://codyhouse.co/ds/components/app/tabbed-features-v2)
+
 ```html
 {% include features/tabbed-feature.html %}
 ```
