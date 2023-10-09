@@ -4,4 +4,4 @@
 
 ### [Headers](https://github.com/teamallnighter/codys-house/wiki/Navigations)
 
-### [Footers(https://github.com/teamallnighter/codys-house/wiki/Navigations)
+### [Footers](https://github.com/teamallnighter/codys-house/wiki/Navigations)
