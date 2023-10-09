@@ -1,16 +1,14 @@
-# Navigations
+# Headers
 
-## Headers
-
-### Mega Navigation
+## Mega Navigation
 
 ```html
 {% include navigation/navigation.html %}
 ```
 
-## Footers
+# Footers
 
-### Footer 1
+## Footer 1
 
 ```html
 {% include navigation/footer.html %}
