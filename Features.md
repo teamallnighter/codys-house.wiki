@@ -1,8 +1,16 @@
 # Tabbed Feature
 
+A list of features accessible one at a time using a tabbed navigation.
+
+The Tabbed Features component shows a list of features; their visibility is controlled using a tabbed navigation.
+
+Each feature is an image but it can be edited with any kind of content.
+
 [Tabbed Feature Info Page](https://codyhouse.co/ds/components/info/tabbed-features-v2)
 
 [Tabbed Feature Demo](https://codyhouse.co/ds/components/app/tabbed-features-v2)
+
+[Report Issues Here](https://github.com/CodyHouse/cd-tabbed-features-v2-changelog)
 
 ```html
 {% include features/tabbed-feature.html %}
